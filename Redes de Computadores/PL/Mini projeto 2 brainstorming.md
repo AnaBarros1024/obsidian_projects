@@ -1,3 +1,6 @@
+links uteis:
+1. https://www.drawio.com
+
 servidores:
 1. tem de ter endereço fixo -> para DNS funcionar
 2. ubuntu server yay com cenas de DNS ("A rede deverá possuir acesso a um serviço DNS, utilizando o serviço disponível no MikroTik e/ou um serviço implementado no Ubuntu Server")
