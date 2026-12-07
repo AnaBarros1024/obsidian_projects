@@ -1,0 +1,9 @@
+- [ ] BLANK
+- [ ] ler enunciado projeto 2
+- [ ] perceber firewalls e vlans ig
+- [x] ver como fazer os routers ficarem em triangulo e ao msm tempo ter todas as 4 LANs
+- [x] mini projeto planning IPv6
+- [x] fazer modulos do curso cisco
+- [x] learn [packet tracer basics](https://www.netacad.com/catalogs/learn?search=packet+tracer+resources)
+- [x] fazer comparação de largura de banda com exemplo real para perceber melhor idk at this point
+- [x] anotar diferentes tipos de IPs que estao no slide 12 cap 1 -> classes A, B, C, D, E, anotei no curso cisco and idc
