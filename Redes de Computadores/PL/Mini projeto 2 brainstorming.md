@@ -1,5 +1,6 @@
 links uteis:
 1. https://www.drawio.com
+2. testando para ver se o sync funciona
 
 servidores:
 1. tem de ter endereço fixo -> para DNS funcionar
